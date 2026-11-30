@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interviewPreparation>
+  <subject name="C Programming">
+    <topic name="Basics">
+      <question id="c01" difficulty="Easy">
+        <title>What is a variable in C?</title>
+        <answer>A variable is a named memory location used to store a value that may change during program execution.</answer>
+      </question>
+      <question id="c02" difficulty="Easy">
+        <title>What is an array?</title>
+        <answer>An array stores multiple values of the same data type in consecutive memory locations.</answer>
+      </question>
+      <question id="c03" difficulty="Medium">
+        <title>What is a pointer?</title>
+        <answer>A pointer is a variable that stores the memory address of another variable.</answer>
+      </question>
+    </topic>
+  </subject>
+  <subject name="C++">
+    <topic name="Object Oriented Programming">
+      <question id="cpp01" difficulty="Easy">
+        <title>What is a class?</title>
+        <answer>A class is a user-defined blueprint that groups data members and member functions.</answer>
+      </question>
+      <question id="cpp02" difficulty="Easy">
+        <title>What is an object?</title>
+        <answer>An object is an instance of a class. It can use the data and functions defined by that class.</answer>
+      </question>
+      <question id="cpp03" difficulty="Medium">
+        <title>What is inheritance?</title>
+        <answer>Inheritance allows a class to acquire properties and functions of another class.</answer>
+      </question>
+    </topic>
+  </subject>
+  <subject name="DBMS">
+    <topic name="Database Fundamentals">
+      <question id="db01" difficulty="Easy">
+        <title>What is a primary key?</title>
+        <answer>A primary key uniquely identifies each row in a table and cannot contain duplicate or NULL values.</answer>
+      </question>
+      <question id="db02" difficulty="Easy">
+        <title>What is SQL?</title>
+        <answer>SQL stands for Structured Query Language. It is used to manage and query relational databases.</answer>
+      </question>
+      <question id="db03" difficulty="Medium">
+        <title>What is normalization?</title>
+        <answer>Normalization organizes data into tables to reduce redundancy and improve data consistency.</answer>
+      </question>
+    </topic>
+  </subject>
+  <subject name="Operating Systems">
+    <topic name="Fundamentals">
+      <question id="os01" difficulty="Easy">
+        <title>What is a process?</title>
+        <answer>A process is a program in execution, along with its current state and allocated resources.</answer>
+      </question>
+      <question id="os02" difficulty="Easy">
+        <title>What is a thread?</title>
+        <answer>A thread is a smaller unit of execution within a process. Threads in a process can share resources.</answer>
+      </question>
+    </topic>
+  </subject>
+  <subject name="Computer Networks">
+    <topic name="Networking Basics">
+      <question id="cn01" difficulty="Easy">
+        <title>What is the OSI model?</title>
+        <answer>The OSI model is a conceptual framework that describes network communication in seven layers.</answer>
+      </question>
+      <question id="cn02" difficulty="Easy">
+        <title>What is an IP address?</title>
+        <answer>An IP address is a logical address used to identify a device on a network.</answer>
+      </question>
+    </topic>
+  </subject>
+  <subject name="Web Development">
+    <topic name="HTML and CSS">
+      <question id="web01" difficulty="Easy">
+        <title>What is HTML?</title>
+        <answer>HTML is the markup language used to structure content on web pages.</answer>
+      </question>
+      <question id="web02" difficulty="Easy">
+        <title>What is CSS?</title>
+        <answer>CSS describes the presentation and layout of HTML elements.</answer>
+      </question>
+      <question id="web03" difficulty="Medium">
+        <title>What is the DOM?</title>
+        <answer>The DOM is a tree-like representation of a web document that JavaScript can read and modify.</answer>
+      </question>
+    </topic>
+  </subject>
+</interviewPreparation>
